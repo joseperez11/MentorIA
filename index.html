@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Evaluación de Estilos de Aprendizaje - Proyecto académico de SENA TIC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <section id="start-screen" class="card center">
+      <img src="logo_cerebro.png" alt="Logo" class="logo">
+      <h1>MENTORIA</h1>
+      <h3 class="muted">APRENDIZAJE QUE SE ADAPTA A TI.</h3>
+      <p class="welcome">Identifica las estrategias que mejor se adaptan a tu forma de aprender y optimizas tu proceso de conocimiento.<br>.</p>
+      <input id="participant-name" type="text" placeholder="Ingresa tu nombre" />
+      <button id="start-btn" class="primary">Comenzar Test</button>
+      <p class="small muted">Descubre cómo aprendes mejor y potencia tus habilidades</p>
+    </section>
+
+    <section id="quiz-screen" class="card hidden">
+      <div class="quiz-header">
+        <h2 id="question-count"></h2>
+        <progress id="progress" value="0" max="16"></progress>
+      </div>
+      <div id="question-area"></div>
+      <div class="quiz-actions">
+        <button id="prev-btn" class="secondary">Anterior</button>
+        <button id="next-btn" class="primary">Siguiente</button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="card hidden">
+      <h2>Resultados del Test</h2>
+      <canvas id="resultChart" width="400" height="400"></canvas>
+      <div id="percentages"></div>
+      <div id="dominant" class="dominant"></div>
+      <button id="download-pdf" class="primary">Descargar resultados en PDF</button>
+      <button id="to-thanks" class="secondary">Finalizar</button>
+    </section>
+
+    <section id="thanks-screen" class="card hidden center">
+      <h2>Gracias por participar</h2>
+      <p>Gracias por participar en la Evaluación de Estilos de Aprendizaje.</p>
+      <p class="muted">Proyecto académico de SENA TIC</p>
+      <button id="restart-btn" class="primary">Reiniciar Test</button>
+    </section>
+
+    <footer class="footer">Evaluación de Estilos de Aprendizaje — Proyecto académico de SENA TIC</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
